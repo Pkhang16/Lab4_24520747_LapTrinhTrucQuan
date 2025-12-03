@@ -1,0 +1,11 @@
+D:\LapTrinhTrucQuan\Lab4\Cau4\Cau4\bin\Debug\Cau4.exe.config
+D:\LapTrinhTrucQuan\Lab4\Cau4\Cau4\bin\Debug\Cau4.exe
+D:\LapTrinhTrucQuan\Lab4\Cau4\Cau4\bin\Debug\Cau4.pdb
+D:\LapTrinhTrucQuan\Lab4\Cau4\Cau4\obj\Debug\Cau4.csproj.AssemblyReference.cache
+D:\LapTrinhTrucQuan\Lab4\Cau4\Cau4\obj\Debug\Cau4.Form1.resources
+D:\LapTrinhTrucQuan\Lab4\Cau4\Cau4\obj\Debug\Cau4.Properties.Resources.resources
+D:\LapTrinhTrucQuan\Lab4\Cau4\Cau4\obj\Debug\Cau4.csproj.GenerateResource.cache
+D:\LapTrinhTrucQuan\Lab4\Cau4\Cau4\obj\Debug\Cau4.csproj.CoreCompileInputs.cache
+D:\LapTrinhTrucQuan\Lab4\Cau4\Cau4\obj\Debug\Cau4.exe
+D:\LapTrinhTrucQuan\Lab4\Cau4\Cau4\obj\Debug\Cau4.pdb
+D:\LapTrinhTrucQuan\Lab4\Cau4\Cau4\obj\Debug\Cau4.exe.config

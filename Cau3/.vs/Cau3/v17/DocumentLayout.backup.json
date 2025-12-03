@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LapTrinhTrucQuan\\Lab4\\Cau3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A343B938-0D3C-4FA5-B2B3-BEE60D6FE4F8}|Cau3\\Cau3.csproj|d:\\laptrinhtrucquan\\lab4\\cau3\\cau3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A343B938-0D3C-4FA5-B2B3-BEE60D6FE4F8}|Cau3\\Cau3.csproj|solutionrelative:cau3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A343B938-0D3C-4FA5-B2B3-BEE60D6FE4F8}|Cau3\\Cau3.csproj|d:\\laptrinhtrucquan\\lab4\\cau3\\cau3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A343B938-0D3C-4FA5-B2B3-BEE60D6FE4F8}|Cau3\\Cau3.csproj|solutionrelative:cau3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A343B938-0D3C-4FA5-B2B3-BEE60D6FE4F8}|Cau3\\Cau3.csproj|D:\\LapTrinhTrucQuan\\Lab4\\Cau3\\cau3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A343B938-0D3C-4FA5-B2B3-BEE60D6FE4F8}|Cau3\\Cau3.csproj|solutionrelative:cau3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 165,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\LapTrinhTrucQuan\\Lab4\\Cau3\\Cau3\\Form1.cs",
+              "RelativeDocumentMoniker": "Cau3\\Form1.cs",
+              "ToolTip": "D:\\LapTrinhTrucQuan\\Lab4\\Cau3\\Cau3\\Form1.cs",
+              "RelativeToolTip": "Cau3\\Form1.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvzIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:43:36.959Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LapTrinhTrucQuan\\Lab4\\Cau3\\Cau3\\Program.cs",
+              "RelativeDocumentMoniker": "Cau3\\Program.cs",
+              "ToolTip": "D:\\LapTrinhTrucQuan\\Lab4\\Cau3\\Cau3\\Program.cs",
+              "RelativeToolTip": "Cau3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:41:04.088Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\LapTrinhTrucQuan\\Lab4\\Cau3\\Cau3\\Form1.cs",
+              "RelativeDocumentMoniker": "Cau3\\Form1.cs",
+              "ToolTip": "D:\\LapTrinhTrucQuan\\Lab4\\Cau3\\Cau3\\Form1.cs [Design]",
+              "RelativeToolTip": "Cau3\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:43:29.695Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
